@@ -13,12 +13,12 @@ function mock(status, body) {
 test('sendText builds the documented GET request', async () => {
   const m = mock(200, { success: true });
   const c = new Whats360({ token: 'T', instanceId: 'D', fetchImpl: m.fetchImpl });
-  await c.sendText('201234567890@s.whatsapp.net', 'Hello');
+  await c.sendText('201030741766@s.whatsapp.net', 'Hello');
   const u = new URL(m.calls[0].url);
   assert.strictEqual(u.origin + u.pathname, 'https://whats360.live/api/v1/send-text');
   assert.strictEqual(u.searchParams.get('token'), 'T');
   assert.strictEqual(u.searchParams.get('instance_id'), 'D');
-  assert.strictEqual(u.searchParams.get('jid'), '201234567890@s.whatsapp.net');
+  assert.strictEqual(u.searchParams.get('jid'), '201030741766@s.whatsapp.net');
   assert.strictEqual(u.searchParams.get('msg'), 'Hello');
   assert.strictEqual(m.calls[0].init.method, 'GET');
 });
