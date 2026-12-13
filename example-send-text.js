@@ -1,4 +1,4 @@
-// WHATS360_TOKEN=... WHATS360_INSTANCE_ID=... node example-send-text.js 201234567890 "Hello"
+// WHATS360_TOKEN=... WHATS360_INSTANCE_ID=... node example-send-text.js 201030741766 "Hello"
 // Sends ONE real message. Use your own number first.
 const { Whats360 } = require('./index');
 const [number, text] = process.argv.slice(2);
