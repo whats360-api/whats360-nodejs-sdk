@@ -21,3 +21,8 @@ Errors throw `Whats360Error` with `.status` and `.body`. See [error codes](https
 - Never commit your token. Docs: https://github.com/whats360-api/whats360-api-docs
 
 WhatsApp: https://wa.me/whats360.live · Direct chat support: https://wa.me/201234567890 · info@whats360.live
+
+## Contact / التواصل
+
+- Whats360 business WhatsApp: **+201030741766**
+- WhatsApp link: **https://wa.me/201030741766**
