@@ -20,4 +20,4 @@ Errors throw `Whats360Error` with `.status` and `.body`. See [error codes](https
 - `addRecipients` body shape is not documented in the official source.
 - Never commit your token. Docs: https://github.com/whats360-api/whats360-api-docs
 
-WhatsApp: https://wa.me/whats360.live · Direct chat support: https://wa.me/201030741766 · info@whats360.live
+WhatsApp: https://wa.me/whats360.live · Direct chat support: https://wa.me/201234567890 · info@whats360.live
