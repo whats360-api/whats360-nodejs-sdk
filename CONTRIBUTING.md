@@ -7,4 +7,4 @@ Thanks for helping improve this project.
 - Keep changes small and focused. Update the CHANGELOG.
 - Open an issue before large changes.
 
-Questions about the platform: https://wa.me/201234567890 or info@whats360.live
+Questions about the platform: https://wa.me/201030741766 or info@whats360.live
